@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Priya",
+        "roll_number": 101,
+        "marks": 90
+    },
+    {
+        "name": "Rahul",
+        "marks": 85
+    },
+    {
+        "name": "Aman",
+        "roll_number": 103,
+        "marks": 95
+    }
+]
